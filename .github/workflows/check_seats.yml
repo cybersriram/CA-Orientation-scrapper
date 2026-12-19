@@ -2,8 +2,8 @@ name: ICAI Seat Checker
 
 on:
   schedule:
-    - cron: "*/2 * * * *" # Runs every 15 minutes (UTC)
-  workflow_dispatch: # Lets you trigger it manually to test
+    - cron: "*/5 * * * *"
+  workflow_dispatch: null
 
 jobs:
   check:
