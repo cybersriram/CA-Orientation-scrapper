@@ -91,3 +91,5 @@ courses = {
 for course_id, course_name in courses.items():
     if check_seats(soup2, course_id):
         print(f"{course_name}: 1")
+
+print("Executed Successfully")
