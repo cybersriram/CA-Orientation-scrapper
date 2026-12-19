@@ -23,4 +23,4 @@ jobs:
       - name: Run seat checker
         env:
           NTFY_URL: ${{ secrets.NTFY_URL }}
-        run: python tracker.py
+        run: python -u tracker.py
